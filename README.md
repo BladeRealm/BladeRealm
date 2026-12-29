@@ -1,17 +1,16 @@
-# Hi there, I'm Oleh! 👋
+# Hi there, I'm Oleh!
 
-I'm a student and software developer based in Poznań, Poland. I am passionate about building robust systems and dedicate my time to deepening my understanding of software engineering, network architecture, and advanced version control. 
+Polytechnic high school graduate based in Poznań, Poland, building foundational skills in software development and IT infrastructure.
 
-### 🚀 What I'm working on
-* **Software Engineering & AI Security:** Expanding my expertise to tackle complex challenges in AI Security Research and secure software development.
-* **IT Infrastructure:** Studying the core of network communication, including client-server models, routing, and hardware configuration (NICs, switches, routers).
-* **Version Control Mastery:** Deep diving into Git mechanics, complex branching strategies, and efficient repository management.
+## Currently Learning
+- **Programming:** JavaScript fundamentals, OOP concepts, algorithmic logic
+- **Tools & OS:** Git, GitHub, basic Linux CLI and networking (OSI, TCP/IP)
+- **Next steps:** Python/Bash scripting basics, relational databases & SQL
 
-### 🛠 Tools & Technologies
-* **Version Control:** Git, GitHub
-* **Languages:** Python, Bash, English B2, Polish (B1+, aiming for B2)
+## Languages
+- **Ukrainian, Russian:** Native
+- **Polish:** B2 (B1 certificate)
+- **English:** B1/B2
 
-### 🌱 Current Goals
-* Securing an internship in Cloud & DevOps, Software Engineering.
-* Consistently dedicating 6 hours daily to intensive programming and technical study sessions.
-* Reaching B2 fluency in English and Polish by late July 2026.
+## Goal
+Looking for entry-level IT training programs, internships, or trainee roles to grow in software development.
